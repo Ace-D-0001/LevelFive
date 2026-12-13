@@ -1,0 +1,4 @@
+group,A,B,A_depth,games,A_wins,B_wins,draws,A_win_loss_ratio,A_wins_moving_first,A_wins_moving_second,avg_moves,A_nodes_per_move,B_nodes_per_move,A_ms_per_move,B_ms_per_move
+Depth study,H4,H2,2,100,33,45,22,0.733,19,14,35.4,24,334,0.059,0.266
+Depth study,H4,H2,4,100,47,26,27,1.808,27,20,37.4,295,311,0.511,0.246
+Depth study,H4,H2,6,100,39,23,38,1.696,19,20,39.0,3201,306,5.534,0.258

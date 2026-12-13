@@ -1,0 +1,342 @@
+{
+  "depth": 5,
+  "games": 100,
+  "best": "H4",
+  "leaderboard": [
+    {
+      "heuristic": "H4",
+      "wins": 175,
+      "losses": 107,
+      "draws": 18,
+      "games": 300,
+      "ratio": 1.6355140186915889
+    },
+    {
+      "heuristic": "H3",
+      "wins": 156,
+      "losses": 121,
+      "draws": 23,
+      "games": 300,
+      "ratio": 1.2892561983471074
+    },
+    {
+      "heuristic": "H2",
+      "wins": 151,
+      "losses": 126,
+      "draws": 23,
+      "games": 300,
+      "ratio": 1.1984126984126984
+    },
+    {
+      "heuristic": "H1",
+      "wins": 86,
+      "losses": 214,
+      "draws": 0,
+      "games": 300,
+      "ratio": 0.40186915887850466
+    }
+  ],
+  "batches": [
+    {
+      "a": {
+        "heuristic": "H1",
+        "depth": 5
+      },
+      "b": {
+        "heuristic": "R",
+        "depth": 5
+      },
+      "games": 100,
+      "aWins": 100,
+      "bWins": 0,
+      "draws": 0,
+      "aWinLossRatio": 100,
+      "aWinsFirst": 50,
+      "aWinsSecond": 50,
+      "avgMoves": 12.3,
+      "aNodesPerMove": 1699.5146421356417,
+      "bNodesPerMove": 0,
+      "aMsPerMove": 1.6251843270303012,
+      "bMsPerMove": 0.0011158761406913726,
+      "group": "vs Random"
+    },
+    {
+      "a": {
+        "heuristic": "H2",
+        "depth": 5
+      },
+      "b": {
+        "heuristic": "R",
+        "depth": 5
+      },
+      "games": 100,
+      "aWins": 100,
+      "bWins": 0,
+      "draws": 0,
+      "aWinLossRatio": 100,
+      "aWinsFirst": 50,
+      "aWinsSecond": 50,
+      "avgMoves": 12.66,
+      "aNodesPerMove": 1771.7859484126984,
+      "bNodesPerMove": 0,
+      "aMsPerMove": 1.640737015246036,
+      "bMsPerMove": 0.0009493382023896055,
+      "group": "vs Random"
+    },
+    {
+      "a": {
+        "heuristic": "H3",
+        "depth": 5
+      },
+      "b": {
+        "heuristic": "R",
+        "depth": 5
+      },
+      "games": 100,
+      "aWins": 100,
+      "bWins": 0,
+      "draws": 0,
+      "aWinLossRatio": 100,
+      "aWinsFirst": 50,
+      "aWinsSecond": 50,
+      "avgMoves": 13.34,
+      "aNodesPerMove": 1558.9552860750366,
+      "bNodesPerMove": 0,
+      "aMsPerMove": 1.3434596152546825,
+      "bMsPerMove": 0.0004992730551857007,
+      "group": "vs Random"
+    },
+    {
+      "a": {
+        "heuristic": "H4",
+        "depth": 5
+      },
+      "b": {
+        "heuristic": "R",
+        "depth": 5
+      },
+      "games": 100,
+      "aWins": 100,
+      "bWins": 0,
+      "draws": 0,
+      "aWinLossRatio": 100,
+      "aWinsFirst": 50,
+      "aWinsSecond": 50,
+      "avgMoves": 12.06,
+      "aNodesPerMove": 1595.5556839826836,
+      "bNodesPerMove": 0,
+      "aMsPerMove": 3.0730547758979028,
+      "bMsPerMove": 0.000793494589838585,
+      "group": "vs Random"
+    },
+    {
+      "a": {
+        "heuristic": "H1",
+        "depth": 5
+      },
+      "b": {
+        "heuristic": "H2",
+        "depth": 5
+      },
+      "games": 100,
+      "aWins": 21,
+      "bWins": 79,
+      "draws": 0,
+      "aWinLossRatio": 0.26582278481012656,
+      "aWinsFirst": 11,
+      "aWinsSecond": 10,
+      "avgMoves": 29.69,
+      "aNodesPerMove": 1381.1010897062179,
+      "bNodesPerMove": 1247.6201506473406,
+      "aMsPerMove": 0.9474189438727503,
+      "bMsPerMove": 0.8868276428376514,
+      "group": "Round robin"
+    },
+    {
+      "a": {
+        "heuristic": "H1",
+        "depth": 5
+      },
+      "b": {
+        "heuristic": "H3",
+        "depth": 5
+      },
+      "games": 100,
+      "aWins": 34,
+      "bWins": 66,
+      "draws": 0,
+      "aWinLossRatio": 0.5151515151515151,
+      "aWinsFirst": 19,
+      "aWinsSecond": 15,
+      "avgMoves": 29.56,
+      "aNodesPerMove": 1331.780152592978,
+      "bNodesPerMove": 1162.8853416477314,
+      "aMsPerMove": 0.9315808624996221,
+      "bMsPerMove": 0.9542276398062968,
+      "group": "Round robin"
+    },
+    {
+      "a": {
+        "heuristic": "H1",
+        "depth": 5
+      },
+      "b": {
+        "heuristic": "H4",
+        "depth": 5
+      },
+      "games": 100,
+      "aWins": 31,
+      "bWins": 69,
+      "draws": 0,
+      "aWinLossRatio": 0.4492753623188406,
+      "aWinsFirst": 14,
+      "aWinsSecond": 17,
+      "avgMoves": 28.89,
+      "aNodesPerMove": 1432.6825263065105,
+      "bNodesPerMove": 1244.2568266053263,
+      "aMsPerMove": 1.086934416315412,
+      "bMsPerMove": 2.113235824345454,
+      "group": "Round robin"
+    },
+    {
+      "a": {
+        "heuristic": "H2",
+        "depth": 5
+      },
+      "b": {
+        "heuristic": "H3",
+        "depth": 5
+      },
+      "games": 100,
+      "aWins": 36,
+      "bWins": 50,
+      "draws": 14,
+      "aWinLossRatio": 0.72,
+      "aWinsFirst": 22,
+      "aWinsSecond": 14,
+      "avgMoves": 32.62,
+      "aNodesPerMove": 1314.2412639584788,
+      "bNodesPerMove": 1222.1850221934067,
+      "aMsPerMove": 1.0925944551961089,
+      "bMsPerMove": 1.1995777108249748,
+      "group": "Round robin"
+    },
+    {
+      "a": {
+        "heuristic": "H2",
+        "depth": 5
+      },
+      "b": {
+        "heuristic": "H4",
+        "depth": 5
+      },
+      "games": 100,
+      "aWins": 36,
+      "bWins": 55,
+      "draws": 9,
+      "aWinLossRatio": 0.6545454545454545,
+      "aWinsFirst": 14,
+      "aWinsSecond": 22,
+      "avgMoves": 30.73,
+      "aNodesPerMove": 1376.5436551305588,
+      "bNodesPerMove": 1288.7996505794258,
+      "aMsPerMove": 1.1152539334278142,
+      "bMsPerMove": 2.359304002169327,
+      "group": "Round robin"
+    },
+    {
+      "a": {
+        "heuristic": "H3",
+        "depth": 5
+      },
+      "b": {
+        "heuristic": "H4",
+        "depth": 5
+      },
+      "games": 100,
+      "aWins": 40,
+      "bWins": 51,
+      "draws": 9,
+      "aWinLossRatio": 0.7843137254901961,
+      "aWinsFirst": 16,
+      "aWinsSecond": 24,
+      "avgMoves": 33.04,
+      "aNodesPerMove": 1194.7154584060597,
+      "bNodesPerMove": 1211.9385508322944,
+      "aMsPerMove": 1.1983873011139723,
+      "bMsPerMove": 2.3405986360888758,
+      "group": "Round robin"
+    }
+  ],
+  "depthStudy": [
+    {
+      "a": {
+        "heuristic": "H4",
+        "depth": 2
+      },
+      "b": {
+        "heuristic": "H2",
+        "depth": 4
+      },
+      "games": 100,
+      "aWins": 33,
+      "bWins": 45,
+      "draws": 22,
+      "aWinLossRatio": 0.7333333333333333,
+      "aWinsFirst": 19,
+      "aWinsSecond": 14,
+      "avgMoves": 35.39,
+      "aNodesPerMove": 24.188694763999337,
+      "bNodesPerMove": 333.76892886014065,
+      "aMsPerMove": 0.05918484726936562,
+      "bMsPerMove": 0.2659478359166301,
+      "group": "Depth study"
+    },
+    {
+      "a": {
+        "heuristic": "H4",
+        "depth": 4
+      },
+      "b": {
+        "heuristic": "H2",
+        "depth": 4
+      },
+      "games": 100,
+      "aWins": 47,
+      "bWins": 26,
+      "draws": 27,
+      "aWinLossRatio": 1.8076923076923077,
+      "aWinsFirst": 27,
+      "aWinsSecond": 20,
+      "avgMoves": 37.38,
+      "aNodesPerMove": 294.58113697894817,
+      "bNodesPerMove": 311.2855343420769,
+      "aMsPerMove": 0.5105377066938225,
+      "bMsPerMove": 0.2464264416176137,
+      "group": "Depth study"
+    },
+    {
+      "a": {
+        "heuristic": "H4",
+        "depth": 6
+      },
+      "b": {
+        "heuristic": "H2",
+        "depth": 4
+      },
+      "games": 100,
+      "aWins": 39,
+      "bWins": 23,
+      "draws": 38,
+      "aWinLossRatio": 1.6956521739130435,
+      "aWinsFirst": 19,
+      "aWinsSecond": 20,
+      "avgMoves": 39.05,
+      "aNodesPerMove": 3201.326901409607,
+      "bNodesPerMove": 306.1053617918888,
+      "aMsPerMove": 5.534378786346067,
+      "bMsPerMove": 0.2579628490456775,
+      "group": "Depth study"
+    }
+  ]
+}

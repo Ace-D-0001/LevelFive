@@ -1,0 +1,16 @@
+{
+  "name": "level-five",
+  "version": "1.0.0",
+  "description": "Level Five: a first-person horror game where each floor's ghost challenges you to Connect Four. Minimax with alpha-beta and four heuristics.",
+  "type": "module",
+  "scripts": {
+    "dev": "node build.js --serve",
+    "build": "node build.js",
+    "experiments": "node experiments/run.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "esbuild": "^0.24.0",
+    "three": "^0.170.0"
+  }
+}
